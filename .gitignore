@@ -1,0 +1,5 @@
+node_modules
+dist
+*.log
+src/database/database.db
+.env
